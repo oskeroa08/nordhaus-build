@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORDHAUS — загородные дома</title>
+<link rel="preload" as="image" href="assets/pine.webp">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top">NORDHAUS</a>
+<nav><a href="#projects">Проекты</a><a href="#system">Технология</a><a href="#about">О компании</a></nav>
+<a class="solid" href="#estimate">Рассчитать проект <i>→</i></a>
+<button id="menu" aria-label="Меню" aria-expanded="false">☰</button>
+</header>
+<main>
+<section class="hero">
+<div class="landscape"><div class="scene"></div></div>
+<div class="paper">
+<div class="tag">Загородные дома</div>
+<h1>Дома для<br>тихой жизни</h1>
+<a class="under" href="#projects">Выбрать проект <span>→</span></a>
+</div>
+<div class="switch">
+<span id="count"></span><button id="title"></button>
+<button id="prev" aria-label="Предыдущий дом">←</button><button id="next" aria-label="Следующий дом">→</button>
+</div>
+</section>
+<section id="projects">
+<div class="bar"><h2>Проекты домов</h2>
+<div class="filters"><button>Все</button><button>До 100 м²</button><button>От 100 м²</button></div></div>
+<div id="grid"></div>
+</section>
+<section id="system">
+<div class="section"><div class="tag">Технология</div><h2>Как устроен дом</h2></div>
+<div class="details">
+<details open><summary>01　 Каркас</summary><p>Основа дома — деревянный каркас. Шаг стоек и расположение опор определяем по планировке, пролётам и нагрузкам для участка.</p></details>
+<details><summary>02　 Тепловой контур</summary><p>Пол, стены и кровлю утепляем по всему контуру. Для каждого проекта отдельно продумываем примыкания окон, дверей и выходов на террасу.</p></details>
+<details><summary>03　 Фасад</summary><p>Выбираем отделку на участке при естественном свете. За деревянной облицовкой оставляем вентиляционный зазор.</p></details>
+</div>
+</section>
+<section id="estimate">
+<div><div class="tag">Предварительный расчёт</div><h2>Ваш дом</h2>
+<label>Проект<select id="model"></select></label>
+<label>Комплектация<select id="level"><option value="0">Тёплый контур</option><option value="28000">С отделкой</option></select></label>
+<label class="option"><input type="checkbox" id="deck"> Добавить террасу 18 м²</label>
+<output aria-live="polite"></output>
+<p>Пример расчёта без стоимости участка, фундамента и подключения коммуникаций.</p>
+<button class="solid" id="download">Скачать расчёт ↓</button></div>
+<div class="landscape"><div class="scene"></div></div>
+</section>
+<section id="about"><div class="tag">О компании</div><h2>Начинаем с участка.</h2><p>Смотрим, где утром встаёт солнце, какие деревья оставить у дома и куда вывести террасу. Так у каждого проекта NORDHAUS появляется своя планировка.</p><a class="under" href="#projects">К проектам →</a></section>
+</main>
+<footer>NORDHAUS · Концепт для портфолио<a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="name">
+<button id="close" aria-label="Закрыть">×</button><div class="tag">Планировка</div>
+<h2 id="name"></h2><p id="spec"></p>
+<div id="floors"></div><div id="plan"></div><p id="desc"></p>
+<button class="solid" id="pick">Рассчитать этот дом →</button>
+</dialog>
+</body></html>
